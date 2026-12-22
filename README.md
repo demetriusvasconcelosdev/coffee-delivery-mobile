@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Adicione um espresso e um latte. O carrinho apresenta duas bebidas por R$ 16,50 e permite remover cada seleção antes da confirmação.
+Adicione um espresso e um latte. Remova o latte antes de confirmar o pedido. O total passa de R$ 16,50 para R$ 7,00. Depois da confirmação, o carrinho permanece vazio ao recarregar.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Cardápio de cafés | Itens escolhidos e total |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Cardápio de cafés"> | <img src="docs/fluxo/2.png" width="310" alt="Itens escolhidos e total"> |
+| Cardápio | Duas bebidas | Somente o espresso | Após confirmar e recarregar |
+| --- | --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Cardápio"> | <img src="docs/fluxo/2.png" width="310" alt="Duas bebidas"> | <img src="docs/fluxo/3.png" width="310" alt="Somente o espresso"> | <img src="docs/fluxo/4.png" width="310" alt="Após confirmar e recarregar"> |
 <!-- /fluxo -->
